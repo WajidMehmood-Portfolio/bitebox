@@ -1,0 +1,61 @@
+lib/
+│
+├── main.dart
+│
+├── core/
+│   ├── constants/
+│   │   └── app_constants.dart
+│   │
+│   ├── routes/
+│   │   └── app_routes.dart
+│   │
+│   └── theme/
+│       ├── app_colors.dart
+│       ├── app_text_styles.dart
+│       └── app_theme.dart
+│
+├── dummy_data/
+│   ├── banners.dart
+│   ├── categories.dart
+│   └── foods.dart
+│
+├── models/
+│   └── models.dart
+│
+├── screens/
+│   ├── address_screen.dart
+│   ├── auth_screen.dart
+│   ├── cart_screen.dart
+│   ├── category_screen.dart
+│   ├── checkout_screen.dart
+│   ├── dark_mode_screen.dart
+│   ├── favorites_screen.dart
+│   ├── food_details_screen.dart
+│   ├── home_screen.dart
+│   ├── notifications_screen.dart
+│   ├── onboarding_screen.dart
+│   ├── order_history_screen.dart
+│   ├── order_success_screen.dart
+│   ├── profile_screen.dart
+│   ├── search_screen.dart
+│   ├── settings_screen.dart
+│   └── splash_screen.dart
+│
+└── widgets/
+    ├── appbars/
+    │   └── custom_app_bar.dart
+    │
+    ├── bottom_navbar/
+    │   └── custom_bottom_nav_bar.dart
+    │
+    ├── buttons/
+    │   └── primary_button.dart
+    │
+    ├── cards/
+    │   └── food_card.dart
+    │
+    ├── loaders/
+    │   └── custom_loader.dart
+    │
+    └── textfields/
+        └── custom_text_field.dart
